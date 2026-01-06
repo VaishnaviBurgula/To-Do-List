@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TO-DO LIST</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="todo-app">
+        <h1>TO-DO LIST</h1>
+        <form class="input-container">
+          <input class="todo-input" placeholder="Add new task.." />
+          <button class="add-button">
+            <i class="fa fa-plus-circle"></i>
+          </button>
+        </form>
+        <div class="filter-tabs">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="Completed">Completed</button>
+          <button class="filter" data-filter="Pending">Pending</button>
+        </div>
+        <div class="todos-container">
+          <ul class="todos"></ul>
+          <img class="empty-image" src="a.jpg" style="width: 280px" />
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>
